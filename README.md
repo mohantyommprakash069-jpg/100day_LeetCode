@@ -275,6 +275,7 @@ LeetCode-Solutions/
 | [1748-sum-of-unique-elements](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [1929-concatenation-of-array](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
@@ -451,6 +452,7 @@ LeetCode-Solutions/
 | [1004-max-consecutive-ones-iii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/3414-maximum-score-of-non-overlapping-intervals/) | Hard |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -589,6 +591,7 @@ LeetCode-Solutions/
 | [0240-search-a-2d-matrix-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0766-toeplitz-matrix](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0766-toeplitz-matrix/) | Easy |
 | [0835-image-overlap](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0835-image-overlap/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [3044-most-frequent-prime](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/3044-most-frequent-prime/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |

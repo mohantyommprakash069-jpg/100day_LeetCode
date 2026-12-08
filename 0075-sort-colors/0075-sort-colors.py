@@ -30,25 +30,35 @@
 class Solution(object):
     def sortColors(self, nums):
 
-        n1 = 0
-        n2 = 0
-        n3 = 0
+        # n1 = 0
+        # n2 = 0
+        # n3 = 0
 
+        # for i in range(len(nums)):
+        #     if nums[i] == 0:
+        #         n1 += 1
+        #     elif nums[i] == 1:
+        #         n2 += 1
+        #     else:
+        #         n3 += 1
+
+        # k = 0
+
+        # for i in range(len(nums)):
+        #     if i < n1:
+        #         nums[i] = 0
+        #     elif i < n1 + n2:
+        #         nums[i] = 1
+        #     else:
+        #         nums[i] = 2
+        n1 = nums.count(0)
+        n2 = nums.count(1)
+        n3 = nums.count(2)
         for i in range(len(nums)):
-            if nums[i] == 0:
-                n1 += 1
-            elif nums[i] == 1:
-                n2 += 1
+            if i<n1:
+                nums[i]=0
+            elif i<n1+n2:
+                nums[i]=1
             else:
-                n3 += 1
-
-        k = 0
-
-        for i in range(len(nums)):
-            if i < n1:
-                nums[i] = 0
-            elif i < n1 + n2:
-                nums[i] = 1
-            else:
-                nums[i] = 2
+                nums[i]=2
         

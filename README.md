@@ -211,6 +211,7 @@ LeetCode-Solutions/
 | [0039-combination-sum](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0039-combination-sum/) | Medium |
 | [0048-rotate-image](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0049-group-anagrams/) | Medium |
+| [0051-n-queens](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0054-spiral-matrix/) | Medium |
 | [0066-plus-one](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0066-plus-one/) | Easy |
@@ -782,6 +783,7 @@ LeetCode-Solutions/
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0039-combination-sum/) | Medium |
+| [0051-n-queens](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0078-subsets/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 ## Monotonic Stack
@@ -834,4 +836,8 @@ LeetCode-Solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->

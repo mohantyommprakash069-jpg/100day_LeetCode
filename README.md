@@ -794,6 +794,7 @@ LeetCode-Solutions/
 | [0022-generate-parentheses](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0039-combination-sum/) | Medium |
 | [0051-n-queens](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0052-n-queens-ii/) | Hard |
 | [0078-subsets](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0078-subsets/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
 ## Monotonic Stack
@@ -851,4 +852,5 @@ LeetCode-Solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0052-n-queens-ii/) | Hard |
 <!---LeetCode Topics End-->

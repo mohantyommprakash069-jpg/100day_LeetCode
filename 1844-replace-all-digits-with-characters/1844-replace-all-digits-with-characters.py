@@ -4,12 +4,8 @@ class Solution(object):
         :type s: str
         :rtype: str
         """
-        result =''
-        for i in range(len(s)):
-            if i%2 == 0:
-                result+=s[i]
-            else:
-                count = int(s[i])
-                char = chr(ord(s[i-1])+count)
-                result+=char
-        return result
+        s=list(s)
+        for i in range(1,len(s),2):
+            count = int(s[i])
+            s[i] = chr(ord(s[i-1])+count)
+        return ''.join(s)

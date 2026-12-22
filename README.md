@@ -166,6 +166,7 @@ LeetCode-Solutions/
 | [0038-count-and-say](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0058-length-of-last-word/) | Easy |
+| [0065-valid-number](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0065-valid-number/) | Hard |
 | [0067-add-binary](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0067-add-binary/) | Easy |
 | [0071-simplify-path](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0071-simplify-path/) | Medium |
 | [0091-decode-ways](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0091-decode-ways/) | Medium |

@@ -80,6 +80,7 @@ LeetCode-Solutions/
 | [0290-word-pattern](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0290-word-pattern/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
 | [0387-first-unique-character-in-a-string](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -124,6 +125,7 @@ LeetCode-Solutions/
 | [0268-missing-number](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0342-power-of-four/) | Easy |
 | [0372-super-pow](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0372-super-pow/) | Medium |
+| [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
 | [0507-perfect-number](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0509-fibonacci-number/) | Easy |
 | [0836-rectangle-overlap](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
@@ -262,6 +264,7 @@ LeetCode-Solutions/
 | [0321-create-maximum-number](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0321-create-maximum-number/) | Hard |
 | [0349-intersection-of-two-arrays](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
 | [0455-assign-cookies](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
@@ -634,6 +637,7 @@ LeetCode-Solutions/
 | ------- | ------- |
 | [0155-min-stack](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0155-min-stack/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0225-implement-stack-using-queues/) | Easy |
+| [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
 | [0705-design-hashset](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0705-design-hashset/) | Easy |
 ## Hash Function
 | Problem Name | Difficulty |
@@ -877,4 +881,8 @@ LeetCode-Solutions/
 | ------- | ------- |
 | [0051-n-queens](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0051-n-queens/) | Hard |
 | [0052-n-queens-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0052-n-queens-ii/) | Hard |
+## Randomized
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
 <!---LeetCode Topics End-->

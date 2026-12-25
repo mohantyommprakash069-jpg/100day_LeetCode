@@ -68,6 +68,7 @@ LeetCode-Solutions/
 | [0138-copy-list-with-random-pointer](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0149-max-points-on-a-line](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0160-intersection-of-two-linked-lists](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0169-majority-element](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0187-repeated-dna-sequences](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0187-repeated-dna-sequences/) | Medium |
@@ -114,6 +115,7 @@ LeetCode-Solutions/
 | [0066-plus-one](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0067-add-binary/) | Easy |
 | [0070-climbing-stairs](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0070-climbing-stairs/) | Easy |
+| [0149-max-points-on-a-line](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0189-rotate-array](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0189-rotate-array/) | Medium |
@@ -245,6 +247,7 @@ LeetCode-Solutions/
 | [0128-longest-consecutive-sequence](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0136-single-number](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0137-single-number-ii/) | Medium |
+| [0149-max-points-on-a-line](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -790,6 +793,7 @@ LeetCode-Solutions/
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0836-rectangle-overlap](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
@@ -867,10 +871,12 @@ LeetCode-Solutions/
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0149-max-points-on-a-line](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |

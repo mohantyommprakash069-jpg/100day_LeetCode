@@ -83,6 +83,7 @@ LeetCode-Solutions/
 | [0350-intersection-of-two-arrays-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
 | [0387-first-unique-character-in-a-string](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0391-perfect-rectangle](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0391-perfect-rectangle/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0705-design-hashset](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0705-design-hashset/) | Easy |
@@ -128,6 +129,7 @@ LeetCode-Solutions/
 | [0342-power-of-four](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0342-power-of-four/) | Easy |
 | [0372-super-pow](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0372-super-pow/) | Medium |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
+| [0391-perfect-rectangle](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0391-perfect-rectangle/) | Hard |
 | [0507-perfect-number](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0509-fibonacci-number/) | Easy |
 | [0836-rectangle-overlap](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
@@ -268,6 +270,7 @@ LeetCode-Solutions/
 | [0349-intersection-of-two-arrays](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
+| [0391-perfect-rectangle](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0391-perfect-rectangle/) | Hard |
 | [0455-assign-cookies](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
@@ -794,6 +797,7 @@ LeetCode-Solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0149-max-points-on-a-line](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
+| [0391-perfect-rectangle](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0391-perfect-rectangle/) | Hard |
 | [0836-rectangle-overlap](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0836-rectangle-overlap/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/2481-minimum-cuts-to-divide-a-circle/) | Easy |
@@ -891,4 +895,8 @@ LeetCode-Solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0381-insert-delete-getrandom-o1-duplicates-allowed/) | Hard |
+## Sweep Line
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0391-perfect-rectangle](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0391-perfect-rectangle/) | Hard |
 <!---LeetCode Topics End-->

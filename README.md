@@ -868,6 +868,7 @@ LeetCode-Solutions/
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0177-nth-highest-salary](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0177-nth-highest-salary/) | Medium |
 | [0196-delete-duplicate-emails](https://github.com/mohantyommprakash069-jpg/100day_LeetCode/tree/main/0196-delete-duplicate-emails/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
